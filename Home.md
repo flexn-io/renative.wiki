@@ -1,1 +1,1 @@
-Visit [renative.org/docs](https://renative.org/docs) to view the documentation.
+Visit [renative.org/docs](https://renative.org/docs/overview/introduction) to view the documentation.
